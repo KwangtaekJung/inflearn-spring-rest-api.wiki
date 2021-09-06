@@ -3,7 +3,7 @@
 - @Valid와 BindingResult (또는 Errors)
   - BindingResult는 항상 @Valid 바로 다음 인자로 사용해야 함. (스프링 MVC)
   - @NotNull, @NotEmpty, @Min, @Max, ... 사용해서 입력값 바인딩할 때 에러 확인할 수 있음
-
+  - 참고: [Annotation으로 Enum 검증하기](https://velog.io/@hellozin/Annotation%EC%9C%BC%EB%A1%9C-Enum-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0)
 - 도메인 Validator 만들기
   - Validator 인터페이스 없이 만들어도 상관없음
 
