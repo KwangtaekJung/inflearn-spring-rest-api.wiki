@@ -7,7 +7,7 @@
 - 도메인 Validator 만들기
   - Validator 인터페이스 없이 만들어도 상관없음
 
-- 테스트 설명 용 애노테이션 만들기
+- 테스트 설명 용 애노테이션 만들기 `=>JUnit5에서는 @DisplayName 지원함.`
   - @Target, @Retention
 
 - 테스트 할 것
