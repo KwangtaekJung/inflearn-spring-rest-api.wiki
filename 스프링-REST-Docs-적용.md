@@ -3,8 +3,9 @@
   - @AutoConfigureRestDocs
 
 - RestDocMockMvc 커스터마이징
+  - 기본으로 만들어지는 문서는 포멧팅이 되어 있지 않아서 보기 불편하다.
   - RestDocsMockMvcConfigurationCustomizer 구현한 빈 등록
-  - @TestConfiguration `=>Test에서만 사용하는 Configuration`
+  - @TestConfiguration `=>Test에서만 사용하는 Configuration임을 명시하는 애너테이션`
   - @Import(RestDocsConfiguration.class)
 
 ```java
@@ -21,6 +22,16 @@ public class RestDocsConfiguration {
             }
         };
     }
+}
+```
+- Import 해준다.
+```java
+@SpringBootTest
+@AutoConfigureMockMvc
+@AutoConfigureRestDocs
+@Import(RestDocsConfiguration.class)
+public class EventControllerTest {
+...
 }
 ```
 
