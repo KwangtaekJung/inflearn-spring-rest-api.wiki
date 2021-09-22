@@ -1,6 +1,7 @@
 ### 25.인덱스 핸들러 만들기
 #### 현재 버전 기준으로 많이 변경됨.
 - https://docs.spring.io/spring-hateoas/docs/current/reference/html/#migrate-to-1.0.changes
+- 참고: https://halfstorage.tistory.com/60
 ```java
     @PostMapping
     public ResponseEntity createEvent(@RequestBody @Valid EventDto eventDto, Errors errors) {
