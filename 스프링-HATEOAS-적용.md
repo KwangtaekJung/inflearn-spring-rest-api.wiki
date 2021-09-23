@@ -6,6 +6,13 @@
   - extends ResourceSupport의 문제
     - @JsonUnwrapped로 해결
     - extends Resource<T>로 해결
+  - The Changes: Presentation models
+    ```
+    ResourceSupport is now RepresentationModel
+    Resource is now EntityModel
+    Resources is now CollectionModel
+    PagedResources is now PagedModel
+    ```
 ```java
     @PostMapping
     public ResponseEntity createEvent(@RequestBody @Valid EventDto eventDto, Errors errors) {
