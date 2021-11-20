@@ -1,3 +1,8 @@
+# 스프링 기반 REST API 개발
+- 출처
+  - https://www.inflearn.com/course/spring_rest-api
+  - 백기선
+
 ## 교육과정
 
 43 강의
