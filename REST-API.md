@@ -44,3 +44,6 @@
   - 방법1: 데이터에 링크 제공
     - **`링크를 어떻게 정의할 것인가? HAL(Hypertext Application Language)`**
   - 방법2: 링크 헤더나 Location을 제공
+
+## 참조
+- [RESTful API 설계 가이드](https://sanghaklee.tistory.com/57)
